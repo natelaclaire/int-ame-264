@@ -6506,6 +6506,188 @@
     "topic": "Immersive Technology and AI"
   },
   {
+    "id": "week-14-student-choice-board-games-conquering-risk",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 1,
+    "title": "Conquering the World, Computer-Style",
+    "url": "https://www.digitpress.com/library/magazines/video_games/video_games_jan83.pdf",
+    "type": "Article",
+    "duration": "~3 min",
+    "notes": "An interview with a programmer who created his own computerized version of Risk for the IBM PC. The article considers automation, statistical analysis, saved games, and how the computer changes the social atmosphere of Risk.\n\nA fascinating primary source, particularly in light of the module on modding and player-driven development. See printed page 52.",
+    "learningOutcomes": [
+      1,
+      5,
+      6
+    ],
+    "required": true,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
+    "id": "week-14-student-choice-board-games-risky-business",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 2,
+    "title": "Risky Business",
+    "url": "https://www.cgwmuseum.org/galleries/issues/cgw_64.pdf",
+    "type": "Article",
+    "duration": "~6 min",
+    "notes": "An original review of the computerized Risk for the Commodore 64. It discusses the benefits of computer opponents, adjustable difficulty, alternate rules, and the challenges of translating a social board game to a computer. Provides an examples of how reviewers evaluated digital adaptations nearly four decades ago. See page 55, continued on page 58.",
+    "learningOutcomes": [
+      1,
+      2,
+      5
+    ],
+    "required": true,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
+    "id": "week-14-student-choice-board-games-risk-official-rules",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 3,
+    "title": "Is RISK: Global Domination based on official rules?",
+    "url": "https://smgstudio.freshdesk.com/support/solutions/articles/11000025091-is-risk-global-domination-based-on-official-rules-",
+    "type": "Article",
+    "duration": "~3 min",
+    "notes": "Explains how SMG Studio worked with Hasbro to reconcile different editions of Risk's rules when developing its mobile adaptation. It also discusses house rules, community feedback, new maps, and expansion of the original game.\n\nThis raises an interesting question: Which version of a board game is the authentic version when families have developed their own ways of playing it?",
+    "learningOutcomes": [
+      1,
+      5,
+      6
+    ],
+    "required": true,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
+    "id": "week-14-student-choice-board-games-microsoft-solitaire",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 4,
+    "title": "Microsoft Solitaire",
+    "url": "https://www.museumofplay.org/games/microsoft-solitaire/",
+    "type": "Article",
+    "duration": "~3 min",
+    "notes": "Explores Solitaire's inclusion in Windows 3.0 in 1990, its role in teaching users how to operate a mouse, and its importance in establishing the casual gaming market. It also discusses why the game deserves recognition despite often being overlooked in video game history.",
+    "learningOutcomes": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "required": true,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
+    "id": "week-14-student-choice-board-games-helped-ai-evolve",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 5,
+    "title": "The Games That Helped AI Evolve",
+    "url": "https://www.ibm.com/history/early-games",
+    "type": "Article",
+    "duration": "~10 min",
+    "notes": "Explores how computerized checkers and backgammon helped researchers advance machine learning. It provides an accessible explanation of why traditional games are particularly useful environments for AI research.",
+    "learningOutcomes": [
+      1,
+      3,
+      5
+    ],
+    "required": true,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
+    "id": "week-14-student-choice-board-games-chores-are-fun",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 6,
+    "title": "Chores Are Fun: Understanding Social Play in Board Games for Digital Tabletop Game Design",
+    "url": "https://dl.digra.org/index.php/dl/article/view/591",
+    "type": "Article",
+    "duration": "~20 min",
+    "notes": "One of the most interesting resources I found. The researchers examine how seemingly mundane activities, such as shuffling cards, distributing pieces, and maintaining the game state, create opportunities for social interaction. Automating these tasks may make games more efficient, but something meaningful may also be lost.",
+    "learningOutcomes": [
+      2,
+      5,
+      6
+    ],
+    "required": true,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
+    "id": "week-14-student-choice-board-games-emotional-reactions",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 7,
+    "title": "Emotional reactions of different interface formats: Comparing digital and traditional board games",
+    "url": "https://journals.sagepub.com/doi/10.1177/1687814016641902",
+    "type": "Article",
+    "duration": "~20 min",
+    "notes": "Uses Monopoly and Jenga to investigate player preferences, emotional responses, and interpersonal interactions in physical and digital gaming environments. Particularly relevant because it examines familiar commercial games rather than abstract experimental games.",
+    "learningOutcomes": [
+      2,
+      5
+    ],
+    "required": true,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
+    "id": "week-14-student-choice-board-games-mahjong",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 8,
+    "title": "A Short History of Mahjong Solitaire",
+    "url": "https://mahjongtide.com/guides/history-of-mahjong-solitaire",
+    "type": "Article",
+    "duration": "~5 min",
+    "notes": "Traces the development of computerized Mahjong Solitaire from the PLATO computer system in 1981 through Activision's Shanghai in 1986 and subsequent browser-based games.\n\nImportantly, it distinguishes traditional multiplayer Mahjong from the familiar single-player tile-matching computer game. This is an interesting example of digitization producing an almost entirely different game.",
+    "learningOutcomes": [
+      1,
+      2,
+      5
+    ],
+    "required": true,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
+    "id": "week-14-student-choice-board-games-better-off-as-video-games",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 9,
+    "title": "Would all board games actually be better off as video games? Which board games should be video games",
+    "url": "https://www.youtube.com/watch?v=kyQV_3L_zvQ",
+    "type": "Podcast on YouTube",
+    "duration": "~41 min",
+    "notes": "The hosts discuss:\n\n- Whether games are primarily about mechanics or player interaction.\n- Which types of board games benefit most from digitization.\n- Games that are less enjoyable in digital form.\n- Standalone adaptations versus virtual tabletop platforms.\n- How digitization can improve accessibility.\n- Personal preferences for physical versus digital gaming.\n\nExamples include Gloomhaven, Carcassonne, Terraforming Mars, Ticket to Ride, and others. It would complement the Chores Are Fun academic paper particularly well.",
+    "learningOutcomes": [
+      2,
+      5,
+      6,
+      8
+    ],
+    "required": true,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
+    "id": "week-14-student-choice-board-games-better-off-as-video-games-copy",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 10,
+    "title": "AlphaGo - The Movie",
+    "url": "https://www.youtube.com/watch?v=WXuK6gekU1Y",
+    "type": "Documentary on YouTube",
+    "duration": "~91 min",
+    "notes": "An award-winning documentary about the 2016 competition between professional Go player Lee Sedol and Google DeepMind's AlphaGo.\n\nBeyond the technology, it examines human achievement, cultural identity, competition, creativity, and our emotional relationship with machines.",
+    "learningOutcomes": [
+      1,
+      2,
+      5,
+      8
+    ],
+    "required": true,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
     "id": "week-15-final-reflection-youtube-game-changers:-the-evolution-and-impact-of-video-games",
     "moduleSlug": "week-15-final-reflection",
     "moduleWeek": 15,
