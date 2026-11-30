@@ -6506,64 +6506,10 @@
     "topic": "Immersive Technology and AI"
   },
   {
-    "id": "week-14-student-choice-board-games-conquering-risk",
-    "moduleSlug": "week-14-student-choice-topics",
-    "moduleWeek": 14,
-    "order": 1,
-    "title": "Conquering the World, Computer-Style",
-    "url": "https://www.digitpress.com/library/magazines/video_games/video_games_jan83.pdf",
-    "type": "Article",
-    "duration": "~3 min",
-    "notes": "An interview with a programmer who created his own computerized version of Risk for the IBM PC. The article considers automation, statistical analysis, saved games, and how the computer changes the social atmosphere of Risk.\n\nA fascinating primary source, particularly in light of the module on modding and player-driven development. See printed page 52.",
-    "learningOutcomes": [
-      1,
-      5,
-      6
-    ],
-    "required": true,
-    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
-  },
-  {
-    "id": "week-14-student-choice-board-games-risky-business",
-    "moduleSlug": "week-14-student-choice-topics",
-    "moduleWeek": 14,
-    "order": 2,
-    "title": "Risky Business",
-    "url": "https://www.cgwmuseum.org/galleries/issues/cgw_64.pdf",
-    "type": "Article",
-    "duration": "~6 min",
-    "notes": "An original review of the computerized Risk for the Commodore 64. It discusses the benefits of computer opponents, adjustable difficulty, alternate rules, and the challenges of translating a social board game to a computer. Provides an examples of how reviewers evaluated digital adaptations nearly four decades ago. See page 55, continued on page 58.",
-    "learningOutcomes": [
-      1,
-      2,
-      5
-    ],
-    "required": true,
-    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
-  },
-  {
-    "id": "week-14-student-choice-board-games-risk-official-rules",
-    "moduleSlug": "week-14-student-choice-topics",
-    "moduleWeek": 14,
-    "order": 3,
-    "title": "Is RISK: Global Domination based on official rules?",
-    "url": "https://smgstudio.freshdesk.com/support/solutions/articles/11000025091-is-risk-global-domination-based-on-official-rules-",
-    "type": "Article",
-    "duration": "~3 min",
-    "notes": "Explains how SMG Studio worked with Hasbro to reconcile different editions of Risk's rules when developing its mobile adaptation. It also discusses house rules, community feedback, new maps, and expansion of the original game.\n\nThis raises an interesting question: Which version of a board game is the authentic version when families have developed their own ways of playing it?",
-    "learningOutcomes": [
-      1,
-      5,
-      6
-    ],
-    "required": true,
-    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
-  },
-  {
     "id": "week-14-student-choice-board-games-microsoft-solitaire",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 4,
+    "order": 1,
     "title": "Microsoft Solitaire",
     "url": "https://www.museumofplay.org/games/microsoft-solitaire/",
     "type": "Article",
@@ -6582,7 +6528,7 @@
     "id": "week-14-student-choice-board-games-helped-ai-evolve",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 5,
+    "order": 2,
     "title": "The Games That Helped AI Evolve",
     "url": "https://www.ibm.com/history/early-games",
     "type": "Article",
@@ -6600,7 +6546,7 @@
     "id": "week-14-student-choice-board-games-chores-are-fun",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 6,
+    "order": 3,
     "title": "Chores Are Fun: Understanding Social Play in Board Games for Digital Tabletop Game Design",
     "url": "https://dl.digra.org/index.php/dl/article/view/591",
     "type": "Article",
@@ -6618,7 +6564,7 @@
     "id": "week-14-student-choice-board-games-emotional-reactions",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 7,
+    "order": 4,
     "title": "Emotional reactions of different interface formats: Comparing digital and traditional board games",
     "url": "https://journals.sagepub.com/doi/10.1177/1687814016641902",
     "type": "Article",
@@ -6635,7 +6581,7 @@
     "id": "week-14-student-choice-board-games-mahjong",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 8,
+    "order": 5,
     "title": "A Short History of Mahjong Solitaire",
     "url": "https://mahjongtide.com/guides/history-of-mahjong-solitaire",
     "type": "Article",
@@ -6653,7 +6599,7 @@
     "id": "week-14-student-choice-board-games-better-off-as-video-games",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 9,
+    "order": 6,
     "title": "Would all board games actually be better off as video games? Which board games should be video games",
     "url": "https://www.youtube.com/watch?v=kyQV_3L_zvQ",
     "type": "Podcast on YouTube",
@@ -6672,7 +6618,7 @@
     "id": "week-14-student-choice-board-games-better-off-as-video-games-copy",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 10,
+    "order": 7,
     "title": "AlphaGo - The Movie",
     "url": "https://www.youtube.com/watch?v=WXuK6gekU1Y",
     "type": "Documentary on YouTube",
@@ -6688,10 +6634,83 @@
     "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
   },
   {
-    "id": "week-14-student-choice-board-games-risk-1996",
+    "id": "week-14-student-choice-board-games-poker-ai",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 8,
+    "title": "Humans Fold: AI Conquers Poker's Final Milestone",
+    "url": "https://www.scientificamerican.com/article/ai-conquers-six-player-poker/",
+    "type": "Article",
+    "duration": "~7 min",
+    "notes": "A Scientific American article examining the development of Pluribus, an artificial intelligence capable of defeating professional players in multiplayer poker.\n\nUnlike chess and Go, poker involves hidden information, uncertainty, and bluffing. Consider why these characteristics present different challenges for artificial intelligence and how research involving traditional games might have applications beyond gaming.",
+    "learningOutcomes": [
+      3,
+      5,
+      8
+    ],
+    "required": true,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
+    "id": "week-14-student-choice-board-games-digital-literacy",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 9,
+    "title": "Digital Literacy Through Gaming",
+    "url": "https://doi.org/10.1016/j.ssaho.2025.101387",
+    "type": "Article",
+    "duration": "~20 min",
+    "notes": "An academic study involving 82 college students that examines gaming in relation to digital literacy. Provides a connection to our earlier module on educational gaming and the potential applications of games beyond entertainment.",
+    "learningOutcomes": [
+      3,
+      5,
+      6
+    ],
+    "required": true,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
+    "id": "week-14-student-choice-board-games-more-than-a-gimmick",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 10,
+    "title": "More Than a Gimmick – Digital Tools for Boardgame Play",
+    "url": "https://www.youtube.com/watch?v=WqVxY1UTyyY",
+    "type": "YouTube",
+    "duration": "~5 min",
+    "notes": "An academic presentation examining the role of digital tools in board game experiences. Rather than focusing exclusively on fully computerized adaptations, it considers how physical and digital gaming can complement one another.\n\nConsider whether the future of tabletop gaming might involve hybrid experiences rather than a choice between physical and digital games.",
+    "learningOutcomes": [
+      2,
+      5,
+      6,
+      8
+    ],
+    "required": true,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
+    "id": "week-14-student-choice-board-games-risk-official-rules",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
     "order": 11,
+    "title": "Is RISK: Global Domination based on official rules?",
+    "url": "https://smgstudio.freshdesk.com/support/solutions/articles/11000025091-is-risk-global-domination-based-on-official-rules-",
+    "type": "Article",
+    "duration": "~3 min",
+    "notes": "Explains how SMG Studio worked with Hasbro to reconcile different editions of Risk's rules when developing its mobile adaptation. It also discusses house rules, community feedback, new maps, and expansion of the original game.\n\nThis raises an interesting question: Which version of a board game is the authentic version when families have developed their own ways of playing it?",
+    "learningOutcomes": [
+      1,
+      5,
+      6
+    ],
+    "required": false,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
+    "id": "week-14-student-choice-board-games-risk-1996",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 12,
     "title": "Risk: The Game of Global Domination (1996)",
     "url": "https://www.mobygames.com/game/3079/risk-the-game-of-global-domination/",
     "type": "Article",
@@ -6709,7 +6728,7 @@
     "id": "week-14-student-choice-board-games-risk-history",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 12,
+    "order": 13,
     "title": "Risk: Playing War with Family and Friends",
     "url": "https://www.museumofplay.org/blog/risk-playing-war-with-family-and-friends/",
     "type": "Article",
@@ -6727,7 +6746,7 @@
     "id": "week-14-student-choice-board-games-35-years-solitaire",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 13,
+    "order": 14,
     "title": "35 Years of Microsoft Solitaire",
     "url": "https://www.youtube.com/watch?v=z8kPuh3r9s0",
     "type": "YouTube",
@@ -6742,10 +6761,28 @@
     "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
   },
   {
+    "id": "week-14-student-choice-board-games-top-10-tabletop-simulator",
+    "moduleSlug": "week-14-student-choice-topics",
+    "moduleWeek": 14,
+    "order": 15,
+    "title": "Top 10 Board Games to Play Online on Tabletop Simulator",
+    "url": "https://www.youtube.com/watch?v=JasuCclZ1v0",
+    "type": "YouTube",
+    "duration": "~18 min",
+    "notes": "An overview of recommended board games that can be played in the video game Tabletop Simulator.",
+    "learningOutcomes": [
+      1,
+      2,
+      6
+    ],
+    "required": false,
+    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
+  },
+  {
     "id": "week-14-student-choice-board-games-computer-chess",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 14,
+    "order": 16,
     "title": "Mastering the Game: A History of Computer Chess",
     "url": "https://www.computerhistory.org/chess/",
     "type": "Online Exhibit",
@@ -6760,28 +6797,10 @@
     "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
   },
   {
-    "id": "week-14-student-choice-board-games-chess-championship",
-    "moduleSlug": "week-14-student-choice-topics",
-    "moduleWeek": 14,
-    "order": 15,
-    "title": "The 1970 United States Computer Chess Championship",
-    "url": "https://doi.org/10.3233/ICG-200149",
-    "type": "Article",
-    "duration": "~15 min",
-    "notes": "An academic retrospective examining an early computer chess competition. Provides historical context for the development of competitive game-playing software and the use of traditional games as benchmarks for computer performance.",
-    "learningOutcomes": [
-      1,
-      3,
-      5
-    ],
-    "required": false,
-    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
-  },
-  {
     "id": "week-14-student-choice-board-games-deep-blue",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 16,
+    "order": 17,
     "title": "Deep Blue C:\\",
     "url": "https://www.ualberta.ca/en/science/about-us/contours/2019-spring-contours/2019/june/deep-blue-ai-chess.html",
     "type": "Article",
@@ -6796,65 +6815,10 @@
     "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
   },
   {
-    "id": "week-14-student-choice-board-games-pandemic",
-    "moduleSlug": "week-14-student-choice-topics",
-    "moduleWeek": 14,
-    "order": 17,
-    "title": "Digital Board Games in Pandemic Times",
-    "url": "https://doi.org/10.31648/mkks.6745",
-    "type": "Article",
-    "duration": "~15 min",
-    "notes": "An academic examination of digital board gaming during the COVID-19 pandemic. Considers how digital adaptations and online platforms provided alternatives to in-person tabletop gaming when physical gatherings were restricted.\n\nConsider how digital board games can help maintain friendships, family connections, and gaming communities when players cannot meet in person. An English-language abstract is available.",
-    "learningOutcomes": [
-      2,
-      5,
-      6
-    ],
-    "required": false,
-    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
-  },
-  {
-    "id": "week-14-student-choice-board-games-digital-literacy",
-    "moduleSlug": "week-14-student-choice-topics",
-    "moduleWeek": 14,
-    "order": 18,
-    "title": "Digital Literacy Through Gaming",
-    "url": "https://doi.org/10.1016/j.ssaho.2025.101387",
-    "type": "Article",
-    "duration": "~20 min",
-    "notes": "An academic study involving 82 college students that examines gaming in relation to digital literacy. Provides a connection to our earlier module on educational gaming and the potential applications of games beyond entertainment.",
-    "learningOutcomes": [
-      3,
-      5,
-      6
-    ],
-    "required": false,
-    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
-  },
-  {
-    "id": "week-14-student-choice-board-games-more-than-a-gimmick",
-    "moduleSlug": "week-14-student-choice-topics",
-    "moduleWeek": 14,
-    "order": 19,
-    "title": "More Than a Gimmick – Digital Tools for Boardgame Play",
-    "url": "https://www.youtube.com/watch?v=WqVxY1UTyyY",
-    "type": "YouTube",
-    "duration": "",
-    "notes": "An academic presentation examining the role of digital tools in board game experiences. Rather than focusing exclusively on fully computerized adaptations, it considers how physical and digital gaming can complement one another.\n\nConsider whether the future of tabletop gaming might involve hybrid experiences rather than a choice between physical and digital games.",
-    "learningOutcomes": [
-      2,
-      5,
-      6,
-      8
-    ],
-    "required": false,
-    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
-  },
-  {
     "id": "week-14-student-choice-board-games-monopoly-mobile",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 20,
+    "order": 18,
     "title": "New MONOPOLY Game Arrives Today on iOS and Android Devices",
     "url": "https://www.marmaladegamestudio.com/news/new-monopoly-game-arrives-today-on-ios-and-android-devices",
     "type": "Article",
@@ -6872,7 +6836,7 @@
     "id": "week-14-student-choice-board-games-marmalade",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 21,
+    "order": 19,
     "title": "Marmalade Game Studio – Games",
     "url": "https://www.marmaladegamestudio.com/games",
     "type": "Website",
@@ -6890,7 +6854,7 @@
     "id": "week-14-student-choice-board-games-rise-of-board-games",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 22,
+    "order": 20,
     "title": "The Rise of Board Games in Today's Tech-Dominated Culture",
     "url": "https://www.pittwire.pitt.edu/pittwire/features-articles/rise-board-games-today-s-tech-dominated-culture",
     "type": "Article",
@@ -6905,29 +6869,10 @@
     "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
   },
   {
-    "id": "week-14-student-choice-board-games-shanghai",
-    "moduleSlug": "week-14-student-choice-topics",
-    "moduleWeek": 14,
-    "order": 23,
-    "title": "Atari Explorer – September/October 1987",
-    "url": "https://www.atarimania.com/mags/pdf/Atari_Explorer_September_October_1987.pdf",
-    "type": "Article",
-    "duration": "~5 min",
-    "notes": "See printed page 32 for a profile of Brodie Lockard, the programmer associated with the development of computerized Mahjong Solitaire and Activision's Shanghai. Lockard's experiences with physical disability provide an interesting connection to our earlier module on accessibility in video games.\n\nThis is also an opportunity to examine a primary source from the early home computer era.",
-    "learningOutcomes": [
-      1,
-      2,
-      5,
-      6
-    ],
-    "required": false,
-    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
-  },
-  {
     "id": "week-14-student-choice-board-games-uno",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 24,
+    "order": 21,
     "title": "Uno Review (2006)",
     "url": "https://www.gamespot.com/reviews/uno-review/1900-6151364/",
     "type": "Article",
@@ -6943,28 +6888,10 @@
     "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
   },
   {
-    "id": "week-14-student-choice-board-games-poker-ai",
-    "moduleSlug": "week-14-student-choice-topics",
-    "moduleWeek": 14,
-    "order": 25,
-    "title": "Humans Fold: AI Conquers Poker's Final Milestone",
-    "url": "https://www.scientificamerican.com/article/ai-conquers-six-player-poker/",
-    "type": "Article",
-    "duration": "~7 min",
-    "notes": "A Scientific American article examining the development of Pluribus, an artificial intelligence capable of defeating professional players in multiplayer poker.\n\nUnlike chess and Go, poker involves hidden information, uncertainty, and bluffing. Consider why these characteristics present different challenges for artificial intelligence and how research involving traditional games might have applications beyond gaming.",
-    "learningOutcomes": [
-      3,
-      5,
-      8
-    ],
-    "required": false,
-    "topic": "From Tabletop to Screen: The Evolution of Traditional Games in Digital Form"
-  },
-  {
     "id": "week-14-student-choice-board-games-superhuman-poker",
     "moduleSlug": "week-14-student-choice-topics",
     "moduleWeek": 14,
-    "order": 26,
+    "order": 22,
     "title": "Superhuman AI for Multiplayer Poker",
     "url": "https://doi.org/10.1126/science.aay2400",
     "type": "Article",

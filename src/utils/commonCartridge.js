@@ -49,6 +49,47 @@ ${bodyHtml}
 </html>`
 }
 
+function buildBrightspaceAdditionalResourcesHtml({ module }) {
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>Additional Readings/Media/Activities for Week ${escapeHtml(module.week)} (optional)</title>
+  <meta name="description" content="">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Bootstrap CDN CSS -->
+  <link rel="stylesheet" href="/shared/HTML-Template-Library/HTML-Templates-V2-Easy/module_templates/../assets/thirdpartylib/bootstrap-3.3.6/css/bootstrap.min.css">
+  <!-- Course Styles -->
+  <link rel="stylesheet" href="/shared/HTML-Template-Library/HTML-Templates-V2-Easy/module_templates/../assets/css/main.min.css">
+</head>
+<body class="content layout-2" role="document">
+  <div class="container-fluid">
+    <main>
+      <div class="row">
+        <div class="col-xs-12 col-sm-offset-2 col-sm-8">
+          <h1>Week ${escapeHtml(module.week)}: Additional Readings / Media / Activities</h1>
+          <p>These are other things you might want to explore. None of them are required!</p>
+          <ul>
+            {{RESOURCES_PLACEHOLDER}}
+          </ul>
+        </div>
+      </div>
+      <footer></footer>
+    </main>
+  </div>
+  <!-- jQuery local fallback (Bootstrap Dependency) -->
+  <script src="/shared/HTML-Template-Library/HTML-Templates-V2-Easy/module_templates/../assets/thirdpartylib/jquery/jquery-1.11.3.min.js"></script>
+  <!-- Bootstrap CDN JS -->
+  <script src="/shared/HTML-Template-Library/HTML-Templates-V2-Easy/module_templates/../assets/thirdpartylib/bootstrap-3.3.6/js/bootstrap.min.js"></script>
+  <!-- SVG Fallback JS -->
+  <script src="/shared/HTML-Template-Library/HTML-Templates-V2-Easy/module_templates/../assets/thirdpartylib/svg4everybody/svg4everybody.min.js"></script>
+  <!-- Course Scripts -->
+  <script src="/shared/HTML-Template-Library/HTML-Templates-V2-Easy/module_templates/../assets/js/main.min.js"></script>
+</body>
+</html>`
+}
+
 function buildOverviewHtml(module, requiredResources, optionalResources, outcomeMap) {
   const requiredList = requiredResources.map((resource) => {
     const lo = (resource.learningOutcomes || [])
@@ -206,22 +247,44 @@ export async function exportModuleAsBrightspaceCartridge({ module, resources, ou
     type: 'webcontent'
   })
 
-  resources.forEach((resource, index) => {
-    const linkFile = `links/${moduleSlug}-${String(index + 1).padStart(2, '0')}.xml`
-    const linkTitle = resource.title || `Resource ${index + 1}`
+  let resourceIndex = 0
+
+  requiredResources.forEach((resource) => {
+    resourceIndex++
+    const linkFile = `links/${moduleSlug}-${String(resourceIndex).padStart(2, '0')}.xml`
+    const linkTitle = resource.title || `Resource ${resourceIndex}`
     const safeUrl = resource.url || 'https://example.com/'
     zip.file(linkFile, buildWebLinkXml({ title: linkTitle, url: safeUrl }))
 
-    const resourceType = resource.required ? 'Required' : 'Optional'
-    const displayTitle = `${linkTitle} (${resourceType}${resource.type ? `, ${resource.type}` : ''})`
-
     entries.push({
-      identifier: `RES_${moduleSlug}_link_${index + 1}`,
+      identifier: `RES_${moduleSlug}_link_${resourceIndex}`,
       href: linkFile,
-      title: displayTitle,
+      title: linkTitle,
       type: 'imswl_xmlv1p1'
     })
   })
+
+  if (optionalResources.length > 0) {
+    const optionalResourcesList = optionalResources.map((resource) => {
+      const displayTitle = resource.title || 'Resource'
+      if (resource.url) {
+        return `<li><a href="${escapeHtml(resource.url)}" target="_blank" rel="noopener" style="text-decoration: none;">${escapeHtml(displayTitle)}</a></li>`
+      }
+      return `<li>${escapeHtml(displayTitle)}</li>`
+    }).join('\n')
+
+    const additionalResourcesHtml = buildBrightspaceAdditionalResourcesHtml({ module })
+      .replace('{{RESOURCES_PLACEHOLDER}}', optionalResourcesList)
+
+    const additionalResourcesHref = `module/${moduleSlug}/additional-resources.html`
+    zip.file(additionalResourcesHref, additionalResourcesHtml)
+    entries.push({
+      identifier: `RES_${moduleSlug}_additional`,
+      href: additionalResourcesHref,
+      title: `Additional Readings/Media/Activities for Week ${module.week} (optional)`,
+      type: 'webcontent'
+    })
+  }
 
   zip.file('imsmanifest.xml', buildManifest({ module, entries }))
 

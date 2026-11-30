@@ -8,55 +8,9 @@ Whatever you want to talk about\!
 
 You decide what we discuss this week\! Students will vote on topics of interest to explore in depth, allowing for a more personalized and engaging learning experience.
 
-26 resources / 1 topic
+22 resources / 1 topic
 
 ## Topic 01: From Tabletop to Screen: The Evolution of Traditional Games in Digital Form
-
-### Conquering the World, Computer-Style
-
-**REQUIRED**
-
-Article | ~3 min
-
-[https://www.digitpress.com/library/magazines/video\_games/video\_games\_jan83.pdf](<https://www.digitpress.com/library/magazines/video_games/video_games_jan83.pdf>)
-
-An interview with a programmer who created his own computerized version of Risk for the IBM PC. The article considers automation, statistical analysis, saved games, and how the computer changes the social atmosphere of Risk.
-
-A fascinating primary source, particularly in light of the module on modding and player-driven development. See printed page 52.
-
-- LO 1: Students will be able to explain the historical development of video games, from early arcade games to contemporary digital gaming platforms.
-- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
-- LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
-
-### Risky Business
-
-**REQUIRED**
-
-Article | ~6 min
-
-[https://www.cgwmuseum.org/galleries/issues/cgw\_64.pdf](<https://www.cgwmuseum.org/galleries/issues/cgw_64.pdf>)
-
-An original review of the computerized Risk for the Commodore 64. It discusses the benefits of computer opponents, adjustable difficulty, alternate rules, and the challenges of translating a social board game to a computer. Provides an examples of how reviewers evaluated digital adaptations nearly four decades ago. See page 55, continued on page 58.
-
-- LO 1: Students will be able to explain the historical development of video games, from early arcade games to contemporary digital gaming platforms.
-- LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
-- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
-
-### Is RISK: Global Domination based on official rules?
-
-**REQUIRED**
-
-Article | ~3 min
-
-[https://smgstudio.freshdesk.com/support/solutions/articles/11000025091-is-risk-global-domination-based-on-official-rules-](<https://smgstudio.freshdesk.com/support/solutions/articles/11000025091-is-risk-global-domination-based-on-official-rules->)
-
-Explains how SMG Studio worked with Hasbro to reconcile different editions of Risk's rules when developing its mobile adaptation. It also discusses house rules, community feedback, new maps, and expansion of the original game.
-
-This raises an interesting question: Which version of a board game is the authentic version when families have developed their own ways of playing it?
-
-- LO 1: Students will be able to explain the historical development of video games, from early arcade games to contemporary digital gaming platforms.
-- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
-- LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
 
 ### Microsoft Solitaire
 
@@ -171,6 +125,69 @@ Beyond the technology, it examines human achievement, cultural identity, competi
 - LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
 - LO 8: Students will be able to discuss potential future trends in gaming, reflecting on emerging technologies, cultural shifts, and player expectations.
 
+### Humans Fold: AI Conquers Poker's Final Milestone
+
+**REQUIRED**
+
+Article | ~7 min
+
+[https://www.scientificamerican.com/article/ai-conquers-six-player-poker/](<https://www.scientificamerican.com/article/ai-conquers-six-player-poker/>)
+
+A Scientific American article examining the development of Pluribus, an artificial intelligence capable of defeating professional players in multiplayer poker.
+
+Unlike chess and Go, poker involves hidden information, uncertainty, and bluffing. Consider why these characteristics present different challenges for artificial intelligence and how research involving traditional games might have applications beyond gaming.
+
+- LO 3: Students will explore the applications of video games beyond entertainment, including their use in medicine, education, and social engagement.
+- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
+- LO 8: Students will be able to discuss potential future trends in gaming, reflecting on emerging technologies, cultural shifts, and player expectations.
+
+### Digital Literacy Through Gaming
+
+**REQUIRED**
+
+Article | ~20 min
+
+[https://doi.org/10.1016/j.ssaho.2025.101387](<https://doi.org/10.1016/j.ssaho.2025.101387>)
+
+An academic study involving 82 college students that examines gaming in relation to digital literacy. Provides a connection to our earlier module on educational gaming and the potential applications of games beyond entertainment.
+
+- LO 3: Students will explore the applications of video games beyond entertainment, including their use in medicine, education, and social engagement.
+- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
+- LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
+
+### More Than a Gimmick – Digital Tools for Boardgame Play
+
+**REQUIRED**
+
+YouTube | ~5 min
+
+[https://www.youtube.com/watch?v=WqVxY1UTyyY](<https://www.youtube.com/watch?v=WqVxY1UTyyY>)
+
+An academic presentation examining the role of digital tools in board game experiences. Rather than focusing exclusively on fully computerized adaptations, it considers how physical and digital gaming can complement one another.
+
+Consider whether the future of tabletop gaming might involve hybrid experiences rather than a choice between physical and digital games.
+
+- LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
+- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
+- LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
+- LO 8: Students will be able to discuss potential future trends in gaming, reflecting on emerging technologies, cultural shifts, and player expectations.
+
+### Is RISK: Global Domination based on official rules?
+
+**EXPLORE FURTHER**
+
+Article | ~3 min
+
+[https://smgstudio.freshdesk.com/support/solutions/articles/11000025091-is-risk-global-domination-based-on-official-rules-](<https://smgstudio.freshdesk.com/support/solutions/articles/11000025091-is-risk-global-domination-based-on-official-rules->)
+
+Explains how SMG Studio worked with Hasbro to reconcile different editions of Risk's rules when developing its mobile adaptation. It also discusses house rules, community feedback, new maps, and expansion of the original game.
+
+This raises an interesting question: Which version of a board game is the authentic version when families have developed their own ways of playing it?
+
+- LO 1: Students will be able to explain the historical development of video games, from early arcade games to contemporary digital gaming platforms.
+- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
+- LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
+
 ### Risk: The Game of Global Domination (1996)
 
 **EXPLORE FURTHER**
@@ -213,6 +230,20 @@ A retrospective celebrating 35 years of Microsoft Solitaire. Complements the Str
 - LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
 - LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
 
+### Top 10 Board Games to Play Online on Tabletop Simulator
+
+**EXPLORE FURTHER**
+
+YouTube | ~18 min
+
+[https://www.youtube.com/watch?v=JasuCclZ1v0](<https://www.youtube.com/watch?v=JasuCclZ1v0>)
+
+An overview of recommended board games that can be played in the video game Tabletop Simulator.
+
+- LO 1: Students will be able to explain the historical development of video games, from early arcade games to contemporary digital gaming platforms.
+- LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
+- LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
+
 ### Mastering the Game: A History of Computer Chess
 
 **EXPLORE FURTHER**
@@ -222,20 +253,6 @@ Online Exhibit | ~30 min
 [https://www.computerhistory.org/chess/](<https://www.computerhistory.org/chess/>)
 
 An online exhibit from the Computer History Museum documenting the history of computer chess. Explores early chess-playing machines, advances in computer programming, competitions between humans and computers, and the relationship between chess and artificial intelligence.
-
-- LO 1: Students will be able to explain the historical development of video games, from early arcade games to contemporary digital gaming platforms.
-- LO 3: Students will explore the applications of video games beyond entertainment, including their use in medicine, education, and social engagement.
-- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
-
-### The 1970 United States Computer Chess Championship
-
-**EXPLORE FURTHER**
-
-Article | ~15 min
-
-[https://doi.org/10.3233/ICG-200149](<https://doi.org/10.3233/ICG-200149>)
-
-An academic retrospective examining an early computer chess competition. Provides historical context for the development of competitive game-playing software and the use of traditional games as benchmarks for computer performance.
 
 - LO 1: Students will be able to explain the historical development of video games, from early arcade games to contemporary digital gaming platforms.
 - LO 3: Students will explore the applications of video games beyond entertainment, including their use in medicine, education, and social engagement.
@@ -254,53 +271,6 @@ An article from the University of Alberta examining the development of computer 
 - LO 1: Students will be able to explain the historical development of video games, from early arcade games to contemporary digital gaming platforms.
 - LO 3: Students will explore the applications of video games beyond entertainment, including their use in medicine, education, and social engagement.
 - LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
-
-### Digital Board Games in Pandemic Times
-
-**EXPLORE FURTHER**
-
-Article | ~15 min
-
-[https://doi.org/10.31648/mkks.6745](<https://doi.org/10.31648/mkks.6745>)
-
-An academic examination of digital board gaming during the COVID-19 pandemic. Considers how digital adaptations and online platforms provided alternatives to in-person tabletop gaming when physical gatherings were restricted.
-
-Consider how digital board games can help maintain friendships, family connections, and gaming communities when players cannot meet in person. An English-language abstract is available.
-
-- LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
-- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
-- LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
-
-### Digital Literacy Through Gaming
-
-**EXPLORE FURTHER**
-
-Article | ~20 min
-
-[https://doi.org/10.1016/j.ssaho.2025.101387](<https://doi.org/10.1016/j.ssaho.2025.101387>)
-
-An academic study involving 82 college students that examines gaming in relation to digital literacy. Provides a connection to our earlier module on educational gaming and the potential applications of games beyond entertainment.
-
-- LO 3: Students will explore the applications of video games beyond entertainment, including their use in medicine, education, and social engagement.
-- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
-- LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
-
-### More Than a Gimmick – Digital Tools for Boardgame Play
-
-**EXPLORE FURTHER**
-
-YouTube
-
-[https://www.youtube.com/watch?v=WqVxY1UTyyY](<https://www.youtube.com/watch?v=WqVxY1UTyyY>)
-
-An academic presentation examining the role of digital tools in board game experiences. Rather than focusing exclusively on fully computerized adaptations, it considers how physical and digital gaming can complement one another.
-
-Consider whether the future of tabletop gaming might involve hybrid experiences rather than a choice between physical and digital games.
-
-- LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
-- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
-- LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
-- LO 8: Students will be able to discuss potential future trends in gaming, reflecting on emerging technologies, cultural shifts, and player expectations.
 
 ### New MONOPOLY Game Arrives Today on iOS and Android Devices
 
@@ -350,23 +320,6 @@ Why might people choose to play physical board games when digital alternatives a
 - LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
 - LO 8: Students will be able to discuss potential future trends in gaming, reflecting on emerging technologies, cultural shifts, and player expectations.
 
-### Atari Explorer – September/October 1987
-
-**EXPLORE FURTHER**
-
-Article | ~5 min
-
-[https://www.atarimania.com/mags/pdf/Atari\_Explorer\_September\_October\_1987.pdf](<https://www.atarimania.com/mags/pdf/Atari_Explorer_September_October_1987.pdf>)
-
-See printed page 32 for a profile of Brodie Lockard, the programmer associated with the development of computerized Mahjong Solitaire and Activision's Shanghai. Lockard's experiences with physical disability provide an interesting connection to our earlier module on accessibility in video games.
-
-This is also an opportunity to examine a primary source from the early home computer era.
-
-- LO 1: Students will be able to explain the historical development of video games, from early arcade games to contemporary digital gaming platforms.
-- LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
-- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
-- LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
-
 ### Uno Review (2006)
 
 **EXPLORE FURTHER**
@@ -383,22 +336,6 @@ Consider how traditional card games helped broaden the appeal of gaming consoles
 - LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
 - LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
 - LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
-
-### Humans Fold: AI Conquers Poker's Final Milestone
-
-**EXPLORE FURTHER**
-
-Article | ~7 min
-
-[https://www.scientificamerican.com/article/ai-conquers-six-player-poker/](<https://www.scientificamerican.com/article/ai-conquers-six-player-poker/>)
-
-A Scientific American article examining the development of Pluribus, an artificial intelligence capable of defeating professional players in multiplayer poker.
-
-Unlike chess and Go, poker involves hidden information, uncertainty, and bluffing. Consider why these characteristics present different challenges for artificial intelligence and how research involving traditional games might have applications beyond gaming.
-
-- LO 3: Students will explore the applications of video games beyond entertainment, including their use in medicine, education, and social engagement.
-- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
-- LO 8: Students will be able to discuss potential future trends in gaming, reflecting on emerging technologies, cultural shifts, and player expectations.
 
 ### Superhuman AI for Multiplayer Poker
 
