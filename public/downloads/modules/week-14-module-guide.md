@@ -8,7 +8,7 @@ Whatever you want to talk about\!
 
 You decide what we discuss this week\! Students will vote on topics of interest to explore in depth, allowing for a more personalized and engaging learning experience.
 
-22 resources / 1 topic
+23 resources / 1 topic
 
 ## Topic 01: From Tabletop to Screen: The Evolution of Traditional Games in Digital Form
 
@@ -20,7 +20,7 @@ Article | ~3 min
 
 [https://www.museumofplay.org/games/microsoft-solitaire/](<https://www.museumofplay.org/games/microsoft-solitaire/>)
 
-Explores Solitaire's inclusion in Windows 3.0 in 1990, its role in teaching users how to operate a mouse, and its importance in establishing the casual gaming market. It also discusses why the game deserves recognition despite often being overlooked in video game history.
+Microsoft Solitaire earned its place in the World Video Game Hall of Fame by successfully blending deep cultural impact with unprecedented global reach. Originally bundled into the Windows 3.0 operating system to help users comfortably practice maneuvering a computer mouse, the program transformed into a massive technological phenomenon. By being continuously distributed across billions of personal computers for over two decades, the title single-handedly sparked the casual game market. Ultimately, this seemingly ordinary card game proved that digital entertainment could universally captivate audiences across the entire globe.
 
 - LO 1: Students will be able to explain the historical development of video games, from early arcade games to contemporary digital gaming platforms.
 - LO 3: Students will explore the applications of video games beyond entertainment, including their use in medicine, education, and social engagement.
@@ -35,7 +35,7 @@ Article | ~10 min
 
 [https://www.ibm.com/history/early-games](<https://www.ibm.com/history/early-games>)
 
-Explores how computerized checkers and backgammon helped researchers advance machine learning. It provides an accessible explanation of why traditional games are particularly useful environments for AI research.
+In the history of computer science, structured strategy games served as the primary testing ground for developing modern artificial intelligence. By utilizing defined rules and clear objectives, early researchers at IBM trained computer programs to improve their performance through trial and error and self-play. Landmark projects like Samuel Checkers and TD-Gammon demonstrated that machines could learn from past outcomes and adapt their strategies, ultimately paving the way for advanced milestones such as Deep Blue and Watson.
 
 - LO 1: Students will be able to explain the historical development of video games, from early arcade games to contemporary digital gaming platforms.
 - LO 3: Students will explore the applications of video games beyond entertainment, including their use in medicine, education, and social engagement.
@@ -45,15 +45,30 @@ Explores how computerized checkers and backgammon helped researchers advance mac
 
 **REQUIRED**
 
-Article | ~20 min
+Academic Paper | ~20 min
 
 [https://dl.digra.org/index.php/dl/article/view/591](<https://dl.digra.org/index.php/dl/article/view/591>)
 
-One of the most interesting resources I found. The researchers examine how seemingly mundane activities, such as shuffling cards, distributing pieces, and maintaining the game state, create opportunities for social interaction. Automating these tasks may make games more efficient, but something meaningful may also be lost.
+This academic paper investigates how human connection develops during traditional tabletop games to help creators build better digital mixed-reality experiences. By analyzing video recordings of game sessions, the researchers discovered that routine administrative tasks—such as enforcing rules, moving pieces, and managing game components—actually serve a vital purpose beyond mere mechanics. These seemingly tedious actions act as a foundation that fosters meaningful player engagement, sparking conversations about tactics, past moves, external topics, and the game itself. Ultimately, the authors caution that automating away these physical chores with technology can strip away valuable opportunities for social bonding, proving that routine overhead is often the secret ingredient to a truly connected gaming experience.
 
 - LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
 - LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
 - LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
+
+### Would all board games actually be better off as video games? Which board games should be video games
+
+**REQUIRED**
+
+Podcast on YouTube | ~41 min
+
+[https://www.youtube.com/watch?v=kyQV\_3L\_zvQ](<https://www.youtube.com/watch?v=kyQV_3L_zvQ>)
+
+This podcast episode discusses whether board games are enhanced by digital adaptations, exploring the boundary between physical tabletop play and computer implementations. It highlights that complex maintenance and fiddly rules often make games better suited for digital formats, while human interaction and social connection remain the core appeal of physical table play. Ultimately, the speakers conclude that while digital tools improve accessibility and reduce setup friction, the choice between screen and cardboard depends on personal preference and the specific design of each game.
+
+- LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
+- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
+- LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
+- LO 8: Students will be able to discuss potential future trends in gaming, reflecting on emerging technologies, cultural shifts, and player expectations.
 
 ### Emotional reactions of different interface formats: Comparing digital and traditional board games
 
@@ -63,7 +78,7 @@ Article | ~20 min
 
 [https://journals.sagepub.com/doi/10.1177/1687814016641902](<https://journals.sagepub.com/doi/10.1177/1687814016641902>)
 
-Uses Monopoly and Jenga to investigate player preferences, emotional responses, and interpersonal interactions in physical and digital gaming environments. Particularly relevant because it examines familiar commercial games rather than abstract experimental games.
+This article uses Monopoly and Jenga to investigate player preferences, emotional responses, and interpersonal interactions in physical and digital gaming environments. Particularly relevant because it examines familiar commercial games rather than abstract experimental games.
 
 - LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
 - LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
@@ -83,30 +98,6 @@ Importantly, it distinguishes traditional multiplayer Mahjong from the familiar 
 - LO 1: Students will be able to explain the historical development of video games, from early arcade games to contemporary digital gaming platforms.
 - LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
 - LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
-
-### Would all board games actually be better off as video games? Which board games should be video games
-
-**REQUIRED**
-
-Podcast on YouTube | ~41 min
-
-[https://www.youtube.com/watch?v=kyQV\_3L\_zvQ](<https://www.youtube.com/watch?v=kyQV_3L_zvQ>)
-
-The hosts discuss:
-
-- Whether games are primarily about mechanics or player interaction.
-- Which types of board games benefit most from digitization.
-- Games that are less enjoyable in digital form.
-- Standalone adaptations versus virtual tabletop platforms.
-- How digitization can improve accessibility.
-- Personal preferences for physical versus digital gaming.
-
-Examples include Gloomhaven, Carcassonne, Terraforming Mars, Ticket to Ride, and others. It would complement the Chores Are Fun academic paper particularly well.
-
-- LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
-- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
-- LO 6: Students will understand the variety of gaming experiences, from indie games to eSports, and will recognize the contributions of diverse communities within the gaming industry.
-- LO 8: Students will be able to discuss potential future trends in gaming, reflecting on emerging technologies, cultural shifts, and player expectations.
 
 ### AlphaGo - The Movie
 
@@ -163,9 +154,7 @@ YouTube | ~5 min
 
 [https://www.youtube.com/watch?v=WqVxY1UTyyY](<https://www.youtube.com/watch?v=WqVxY1UTyyY>)
 
-An academic presentation examining the role of digital tools in board game experiences. Rather than focusing exclusively on fully computerized adaptations, it considers how physical and digital gaming can complement one another.
-
-Consider whether the future of tabletop gaming might involve hybrid experiences rather than a choice between physical and digital games.
+This research presentation investigates the growing intersection of technology and tabletop gaming by analyzing insights gathered from prominent industry professionals. The author outlines five central themes that capture both the industry's excitement and hesitation regarding hybrid games, highlighting challenges such as screen time concerns, development expenses, and environmental footprints. To help creators navigate this evolving landscape, the presentation establishes guiding design principles—including traceability, completeness, integration, privacy, and materiality—ensuring that digital enhancements respect the tactile nature of physical play. Ultimately, the speaker's purpose is to encourage developers to thoughtfully blend digital tools with traditional components so that technology enriches rather than overshadows the core board gaming experience.
 
 - LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
 - LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
@@ -224,7 +213,7 @@ YouTube
 
 [https://www.youtube.com/watch?v=z8kPuh3r9s0](<https://www.youtube.com/watch?v=z8kPuh3r9s0>)
 
-A retrospective celebrating 35 years of Microsoft Solitaire. Complements the Strong National Museum of Play article and provides an opportunity to reflect on the longevity and cultural significance of one of the most widely recognized casual computer games.
+A retrospective celebrating 35 years of Microsoft Solitaire. Provides an opportunity to reflect on the longevity and cultural significance of one of the most widely recognized casual computer games.
 
 - LO 1: Students will be able to explain the historical development of video games, from early arcade games to contemporary digital gaming platforms.
 - LO 2: Students will be able to critically assess how video games reflect and shape cultural values, norms, and societal issues.
@@ -312,7 +301,7 @@ Article | ~5 min
 
 [https://www.pittwire.pitt.edu/pittwire/features-articles/rise-board-games-today-s-tech-dominated-culture](<https://www.pittwire.pitt.edu/pittwire/features-articles/rise-board-games-today-s-tech-dominated-culture>)
 
-An article from the University of Pittsburgh examining the continued popularity of physical board games in an increasingly digital society. Provides a counterpoint to resources focused on the advantages of computerized adaptations.
+An article from the University of Pittsburgh examining the continued popularity of physical board games in an increasingly digital society. Provides a counterpoint to our resources focused on the advantages of computerized adaptations.
 
 Why might people choose to play physical board games when digital alternatives are readily available? Are there aspects of the physical experience that technology cannot easily reproduce?
 
@@ -350,5 +339,18 @@ The original peer-reviewed research article published in Science documenting the
 This resource is particularly appropriate for students interested in computer science, artificial intelligence, game theory, and the applications of gaming research beyond entertainment.
 
 - LO 3: Students will explore the applications of video games beyond entertainment, including their use in medicine, education, and social engagement.
+- LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
+- LO 8: Students will be able to discuss potential future trends in gaming, reflecting on emerging technologies, cultural shifts, and player expectations.
+
+### Catan in VR - Full Runthrough
+
+**EXPLORE FURTHER**
+
+YouTube | ~40 min
+
+[https://www.youtube.com/watch?v=-ifU8IBhYLM](<https://www.youtube.com/watch?v=-ifU8IBhYLM>)
+
+Provides a look at playing the Catan board game in virtual reality.
+
 - LO 5: Students will gain insights into how technologies like artificial intelligence, virtual reality, and online connectivity shape gaming experiences.
 - LO 8: Students will be able to discuss potential future trends in gaming, reflecting on emerging technologies, cultural shifts, and player expectations.
